@@ -15,12 +15,13 @@ The project also includes a Star Restaurant Finder dashboard that brings togethe
 - Examine restaurant ratings and cost patterns.
 - Understand the relationship between ratings, votes and service availability.
 - Compare customer engagement across delivery and table-booking options.
+- Explore the relationship between restaurant ratings, average cost and cuisine variety.
 - Identify potential star restaurants using multiple performance indicators.
 
 ## 🛠️ Tools & Technologies
 
-- Tableau – Data visualisation and interactive dashboard creation.
-- Data preparation – Dataset transformation and cuisine-level data exploration.
+- Tableau Public – Data visualisation and interactive dashboard creation.
+- Data Preparation – Dataset transformation and cuisine-level data exploration.
 
 ## 📊 Visualisations & Analysis
 
@@ -34,46 +35,67 @@ The project includes 13 visualisations:
 6. **Top 10 Cuisines:** Identifies the most popular cuisines using an exploded dataset.
 7. **Cost Distribution:** Explores restaurant cost patterns.
 8. **Rating Distribution:** Examines the distribution of restaurant ratings.
-9. **Rating vs Cost of Delivery:** Explores the relationship between restaurant ratings and delivery-related costs.
+9. **Rating vs Cost of Delivery:** Explores the relationship between restaurant ratings and average cost.
 10. **Rating by Online Delivery:** Compares ratings across online delivery availability.
 11. **Rating by Table Booking:** Examines rating patterns based on table-booking availability.
 12. **Rating vs Number of Cuisines:** Explores the relationship between cuisine variety and restaurant ratings.
-13. **Star Restaurant Finder:** Combines restaurant performance indicators to identify potential star restaurants.
+13. **Star Restaurant Finder:** Combines restaurant performance indicators to explore potential star restaurants.
 
 ## 📈 Interactive Dashboards
 
-The project includes the following dashboards:
+The project includes four interactive dashboards:
 
 ### 1. Restaurant Overview Dashboard
-Provides an overview of restaurant distribution, cuisines, costs, ratings and service availability.
 
-### 2. Dashboard of Rating Influencers
-Explores factors associated with restaurant ratings, including cost, delivery, table booking, votes and cuisine variety.
+Provides an overview of restaurant distribution, popular cuisines, franchise distribution and cost patterns.
 
-### 3. Star Restaurant Dashboard
-Combines restaurant popularity, service attributes, cuisine offerings and customer ratings to help identify potential star restaurants.
+### 2. Rating & Engagement Analysis Dashboard
+
+Explores customer ratings and engagement through rating distribution, votes by delivery, and rating comparisons across online delivery and table-booking categories.
+
+### 3. Star Restaurant Finder Dashboard
+
+Combines restaurant popularity, ratings and service attributes to explore potential star restaurants. It also includes online delivery and table-booking ratios and a Top Star Restaurants view.
+
+### 4. Rating Influencers Dashboard
+
+Explores variables associated with restaurant ratings, including average cost and number of cuisines.
 
 ## 🔍 Key Highlights
 
 - Explored restaurant distribution across geographical locations.
-- Identified the top 10 cuisines across cities using an exploded dataset.
+- Identified the top 10 cuisines using an exploded dataset.
 - Examined restaurant rating and cost patterns.
 - Compared customer votes and ratings across service categories.
-- Developed interactive dashboards to bring together multiple restaurant performance indicators.
-
-## 📁 Project Files
-
-- Tableau workbook: [Add your Tableau workbook filename]
-- Dataset: [Add dataset filename, if permitted to share]
-- Dashboard screenshots: [Add screenshots]
+- Explored rating patterns across online delivery and table-booking availability.
+- Developed four interactive dashboards to bring together multiple restaurant performance indicators.
 
 ## 🖼️ Dashboard Previews
 
-Add screenshots of the following:
-- Restaurant Overview Dashboard
-- Rating Influencers Dashboard
-- Star Restaurant Dashboard
+### 1. Restaurant Overview Dashboard
+
+![Restaurant Overview Dashboard](Dashboard%20Screenshots/restaurant-overview.png)
+
+### 2. Rating & Engagement Analysis Dashboard
+
+![Rating and Engagement Analysis Dashboard](Dashboard%20Screenshots/rating%20%26%20engagement%20analysis.png)
+
+### 3. Star Restaurant Finder Dashboard
+
+![Star Restaurant Finder Dashboard](Dashboard%20Screenshots/star-restaurant-dashboard.png)
+
+### 4. Rating Influencers Dashboard
+
+![Rating Influencers Dashboard](Dashboard%20Screenshots/rating-influencers.png)
+
+## 📁 Project Files
+
+- **Tableau Workbook:** `Restaurant_Analysis.twbx`
+- **Dataset:** Available in the `Dataset` folder, subject to sharing permissions.
+- **Dashboard Screenshots:** Available in the `Dashboard Screenshots` folder.
 
 ## 💡 Conclusion
 
-This project demonstrates the use of Tableau to explore restaurant data, identify patterns in customer preferences and visualise factors associated with restaurant performance. The interactive dashboards provide a consolidated view of restaurant characteristics and support data-driven exploration of potential star restaurants.
+This project demonstrates the use of Tableau to explore restaurant data, identify patterns in customer preferences and visualise factors associated with restaurant performance.
+
+The interactive dashboards provide a consolidated view of restaurant characteristics, customer engagement, pricing and ratings, supporting data-driven exploration of potential star restaurants.
